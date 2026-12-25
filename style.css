@@ -1,0 +1,393 @@
+/* style.css: look and layout for the whole site. Works on phones and computers. */
+
+:root {
+    --text: #1f2937;
+    --background: #f8fafc;
+    --card: #ffffff;
+    --border: #d1d5db;
+    --accent: #2563eb;
+    --success: #15803d;
+    --muted: #4b5563;
+}
+
+/* border-box: padding and borders count inside an element's width, so boxes never overflow. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--background);
+}
+
+img, iframe {
+    max-width: 100%;
+}
+
+/* Skip link: lets keyboard users jump past the menu. Only visible when focused. */
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    z-index: 10;
+    padding: 0.5rem 1rem;
+    background: #ffffff;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.skip-link:focus {
+    left: 0;
+}
+
+/* A clear outline for keyboard users */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+    background: var(--accent);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+#xp-display {
+    margin-left: auto;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ---------- Page layout ---------- */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+h1 {
+    line-height: 1.2;
+}
+
+a {
+    color: #1d4ed8;
+}
+
+.lead {
+    font-size: 1.15rem;
+    color: var(--muted);
+}
+
+/* ---------- Home page cards ---------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 2rem;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.button-link {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    min-height: 44px;
+    background: var(--accent);
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.button-link:hover {
+    background: #1d4ed8;
+}
+
+/* ---------- Lessons ---------- */
+.lesson {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.lesson h2 {
+    margin-top: 0;
+}
+
+.lesson h3 {
+    margin: 1.25rem 0 0.25rem;
+    font-size: 1.05rem;
+}
+
+.lesson-sources {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+details {
+    margin: 0.75rem 0;
+    padding: 0.5rem 0.75rem;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.complete-btn {
+    margin-top: 1rem;
+    min-height: 44px;
+    padding: 0.6rem 1.2rem;
+    border: 0;
+    border-radius: 8px;
+    background: var(--success);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Completed state */
+.complete-btn:disabled {
+    background: #166534;
+    cursor: default;
+}
+
+/* Waiting state (the reading timer is still counting down) */
+.complete-btn.waiting:disabled {
+    background: #4b5563;
+    cursor: not-allowed;
+}
+
+/* ---------- Quiz ---------- */
+.quiz-progress {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+.quiz-question {
+    margin-top: 0.25rem;
+}
+
+.quiz-options {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.quiz-option {
+    min-height: 44px;
+    padding: 0.6rem 1rem;
+    text-align: left;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text);
+    background: #ffffff;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.quiz-option:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: #eff6ff;
+}
+
+.quiz-option:disabled {
+    cursor: default;
+}
+
+.quiz-option.correct {
+    background: #dcfce7;
+    border-color: #15803d;
+    color: #14532d;
+}
+
+.quiz-option.wrong {
+    background: #fee2e2;
+    border-color: #b91c1c;
+    color: #7f1d1d;
+}
+
+.quiz-feedback {
+    min-height: 1.5rem;
+    font-weight: 500;
+}
+
+.quiz-next {
+    min-height: 44px;
+    padding: 0.6rem 1.2rem;
+    border: 0;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.quiz-result {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* ---------- Dashboard ---------- */
+.bar {
+    height: 14px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    width: 0;
+    height: 100%;
+    background: var(--accent);
+    transition: width 0.4s;
+}
+
+.module {
+    margin-bottom: 1rem;
+}
+
+.module p {
+    margin: 0 0 0.25rem;
+    font-weight: 600;
+}
+
+.badge-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.badge {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1rem;
+    border: 2px solid;
+    border-radius: 12px;
+}
+
+.badge.earned {
+    background: #dcfce7;
+    border-color: #15803d;
+    color: #14532d;
+}
+
+.badge.locked {
+    background: #e5e7eb;
+    border-color: #9ca3af;
+    color: #4b5563;
+}
+
+.danger-btn {
+    min-height: 44px;
+    padding: 0.6rem 1.2rem;
+    background: #ffffff;
+    color: #b91c1c;
+    border: 2px solid #b91c1c;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    padding: 1.5rem;
+    text-align: center;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+}
+
+/* ---------- Phones and small screens ---------- */
+@media (max-width: 600px) {
+    nav {
+        gap: 0.25rem 1rem;
+        padding: 0.5rem 1rem;
+    }
+
+    nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    /* XP display gets its own line under the links */
+    #xp-display {
+        width: 100%;
+        margin-left: 0;
+        padding-bottom: 0.25rem;
+    }
+
+    main {
+        margin: 1rem auto;
+        padding: 0 1rem;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .lesson {
+        padding: 1rem;
+    }
+}
+
+/* Respect people who turn animations off in their system settings */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Module 1: what AI is, how machine learning works, and a quiz.">
+    <title>AI Fundamentals | AI Learning Portal</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+        <nav aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="fundamentals.html" aria-current="page">Fundamentals</a>
+            <a href="tools.html">Tools</a>
+            <a href="ethics.html">Ethics</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="references.html">Sources</a>
+            <span id="xp-display" aria-live="polite"></span>
+        </nav>
+    </header>
+
+    <main id="main">
+        <noscript><p><strong>This site needs JavaScript to save your XP and run the quizzes. Please turn it on.</strong></p></noscript>
+
+        <h1>Module 1: AI Fundamentals</h1>
+        <p class="lead">Two short lessons and a quiz. Read each lesson, press the button when it unlocks, then take the quiz.</p>
+
+        <section class="lesson" aria-labelledby="fund-1-title">
+            <h2 id="fund-1-title">Lesson 1: What is AI?</h2>
+            <p><strong>Goal:</strong> After this lesson you can explain what AI is, name two examples you use every day, and tell AI apart from an ordinary program.</p>
+
+            <h3>The idea</h3>
+            <p>Artificial intelligence (AI) means computer systems that do tasks that normally need human thinking, such as understanding language, recognizing patterns, and making predictions or decisions.</p>
+            <p>What makes AI different from an ordinary program? A normal program follows steps that a programmer wrote for every situation. An AI system is built to find patterns in lots of examples, then use those patterns on new cases it has never seen.</p>
+            <p>The AI we use today is narrow AI. It is very good at one kind of job, like translating text or recommending videos, but it cannot switch to a totally different job the way a person can.</p>
+
+            <h3>Example</h3>
+            <p>Think about the videos your phone suggests. Nobody wrote a rule just for you. The system studies what millions of people watched and liked, then predicts what you will probably want next. Other everyday examples are spam filters, voice assistants, and face unlock.</p>
+
+            <h3>Try it</h3>
+            <p>Look at this list: a calculator, a spam filter, video recommendations, a kitchen timer, a voice assistant, and a digital alarm clock. Decide which ones are AI and which are ordinary programs. For each one, ask: did someone write a rule for every case, or did it learn from examples?</p>
+            <details>
+                <summary>Check your thinking</summary>
+                <p>AI (learns from examples): the spam filter, video recommendations, and the voice assistant. Ordinary programs (fixed rules): the calculator, the kitchen timer, and the digital alarm clock.</p>
+            </details>
+
+            <h3>Key words</h3>
+            <ul>
+                <li><strong>Artificial intelligence (AI):</strong> computer systems that perform tasks that normally need human thinking.</li>
+                <li><strong>Algorithm:</strong> step-by-step instructions that a computer follows.</li>
+                <li><strong>Narrow AI:</strong> AI built to do one specific kind of task.</li>
+            </ul>
+
+            <p class="lesson-sources">Sources for this lesson: <a href="https://azure.microsoft.com/en-us/overview/what-is-artificial-intelligence/">Microsoft Azure: What is artificial intelligence?</a>; <a href="https://horizon.mit.edu/sample-articles/what-is-ai">MIT Horizon: What is AI?</a>; <a href="https://www.ibm.com/think/topics/machine-learning">IBM: What is machine learning?</a></p>
+
+            <button class="complete-btn" data-lesson="fund-1" data-xp="20">Mark complete (+20 XP)</button>
+        </section>
+
+        <section class="lesson" aria-labelledby="fund-2-title">
+            <h2 id="fund-2-title">Lesson 2: How does a machine learn?</h2>
+            <p><strong>Goal:</strong> After this lesson you can explain training data, a model, and the difference between supervised and unsupervised learning.</p>
+
+            <h3>The idea</h3>
+            <p>Machine learning (ML) is the part of AI where a computer learns patterns from data instead of being given every rule. The logic is not written out by a programmer. It is learned from experience.</p>
+            <p>Here is the basic cycle. First, people collect <strong>training data</strong>, the examples the system learns from. A learning algorithm looks at the examples and makes predictions. The system measures how wrong it was, adjusts itself to reduce the error, and repeats this many times. The result is called a <strong>model</strong>, and the model is what you actually use to make predictions on new data.</p>
+            <p>There are two main ways to learn. In <strong>supervised learning</strong> the examples are labeled, like emails marked "spam" or "not spam". In <strong>unsupervised learning</strong> there are no labels, and the system looks for groups and patterns by itself.</p>
+            <p>Data quality matters as much as quantity. A model only learns from what it is shown, so poor or one-sided data leads to poor results.</p>
+
+            <h3>Example</h3>
+            <p>A spam filter is shown thousands of emails that people already labeled. At first it guesses badly. Each time, it checks its guesses against the labels and adjusts, until it is accurate on emails it has never seen.</p>
+
+            <h3>Try it</h3>
+            <p>Search for Google's Teachable Machine and use your webcam to train a tiny model that tells two objects apart. Notice what happens when you give it only 2 examples compared with 20. No camera? On paper, write 6 email subject lines and label each one spam or not spam. Then write down what patterns a model could pick up.</p>
+            <details>
+                <summary>Check your thinking</summary>
+                <p>With very few examples the model usually makes more mistakes, because it has little to learn from. With more varied examples it gets better. For the paper activity, common patterns are words like "free" or "winner", ALL CAPS, and strange links.</p>
+            </details>
+
+            <h3>Key words</h3>
+            <ul>
+                <li><strong>Machine learning:</strong> AI that learns patterns from data instead of following hand-written rules.</li>
+                <li><strong>Training data:</strong> the examples a model learns from.</li>
+                <li><strong>Model:</strong> the result of training. It is used to make predictions on new data.</li>
+                <li><strong>Supervised learning:</strong> learning from labeled examples.</li>
+                <li><strong>Unsupervised learning:</strong> finding patterns in data that has no labels.</li>
+            </ul>
+
+            <p class="lesson-sources">Sources for this lesson: <a href="https://www.ibm.com/think/topics/machine-learning">IBM: What is machine learning?</a>; <a href="https://ibm.com/think/topics/training-data">IBM: What is training data?</a>; <a href="https://www.ibm.com/topics/model-training">IBM: What is model training?</a>; <a href="https://blog.google/innovation-and-ai/products/teachable-machine/">Google Blog: Teachable Machine 2.0 makes AI easier for everyone</a></p>
+
+            <button class="complete-btn" data-lesson="fund-2" data-xp="20">Mark complete (+20 XP)</button>
+        </section>
+
+        <section class="lesson" aria-labelledby="fund-quiz-title">
+            <h2 id="fund-quiz-title">Module 1 Quiz: AI Fundamentals</h2>
+            <p>Answer 5 questions. You need 3 correct to pass and earn +30 XP.</p>
+            <div id="quiz"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>AI Learning Portal | A TSA Webmaster project for grades 9-12 | <a href="references.html">Sources and credits</a></p>
+    </footer>
+
+    <script src="js/progress.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+    <script>
+        const QUESTIONS = [
+            {
+                "question": "Which sentence best describes artificial intelligence?",
+                "options": [
+                    "Computer systems that perform tasks that normally need human thinking",
+                    "Any computer that is connected to the internet all day long",
+                    "A robot with a body that looks and moves like a human",
+                    "A program that follows a fixed rule written for every case"
+                ],
+                "answer": 0,
+                "explanation": "AI is about doing tasks that normally need human thinking, like understanding language or recognizing patterns. A program with a fixed rule for every case is an ordinary program."
+            },
+            {
+                "question": "Which of these is an example of AI you might use every day?",
+                "options": [
+                    "A calculator adding two numbers",
+                    "A spam filter that learns which emails are junk",
+                    "A kitchen timer counting down to zero",
+                    "A digital clock that shows the time"
+                ],
+                "answer": 1,
+                "explanation": "A spam filter learns patterns from many example emails. The other three follow fixed rules and do not learn from data."
+            },
+            {
+                "question": "In machine learning, what is training data?",
+                "options": [
+                    "The password needed to log in to the model",
+                    "The screen that displays the model's results",
+                    "The examples that the model learns patterns from",
+                    "A list of rules that a programmer wrote by hand"
+                ],
+                "answer": 2,
+                "explanation": "Training data is the set of examples a model learns from. Learning from examples, instead of hand-written rules, is what makes it machine learning."
+            },
+            {
+                "question": "What is the difference between supervised and unsupervised learning?",
+                "options": [
+                    "Supervised learning is only used on phones, unsupervised only on laptops",
+                    "Supervised learning needs no data, unsupervised learning needs a lot",
+                    "Supervised learning is slower, unsupervised learning is always more accurate",
+                    "Supervised learning uses labeled examples, unsupervised learning does not"
+                ],
+                "answer": 3,
+                "explanation": "Supervised learning uses labeled data, like emails marked spam or not spam. Unsupervised learning looks for patterns in data without labels."
+            },
+            {
+                "question": "Why does the quality of training data matter?",
+                "options": [
+                    "A model only learns from what it is shown, so poor data gives poor results",
+                    "Good data makes a model run on any device without electricity",
+                    "Data quality only matters for the color of the website",
+                    "A model can always fix bad data by itself without any help"
+                ],
+                "answer": 0,
+                "explanation": "A model learns patterns from its data. If the data is poor or one-sided, the model learns the wrong patterns and its predictions suffer."
+            }
+        ];
+        setupQuiz("quiz", QUESTIONS, "fund-quiz", 30);
+    </script>
+</body>
+</html>

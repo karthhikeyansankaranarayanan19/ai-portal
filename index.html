@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An interactive AI learning portal for grades 9-12: three modules, quizzes, XP and badges.">
+    <title>Home | AI Learning Portal</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+        <nav aria-label="Main">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="fundamentals.html">Fundamentals</a>
+            <a href="tools.html">Tools</a>
+            <a href="ethics.html">Ethics</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="references.html">Sources</a>
+            <span id="xp-display" aria-live="polite"></span>
+        </nav>
+    </header>
+
+    <main id="main">
+        <noscript><p><strong>This site needs JavaScript to save your XP and run the quizzes. Please turn it on.</strong></p></noscript>
+
+        <h1>AI Learning Portal</h1>
+        <p class="lead">Learn what AI is, how to use AI tools well, and how to use them honestly in school. Finish lessons and quizzes to earn XP, level up, and collect badges.</p>
+
+        <section aria-labelledby="modules-title">
+            <h2 id="modules-title">Choose a module</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>1. AI Fundamentals</h3>
+                    <p>What AI is and how machines learn from data.</p>
+                    <a class="button-link" href="fundamentals.html">Start module</a>
+                </div>
+                <div class="card">
+                    <h3>2. AI Tools and Techniques</h3>
+                    <p>Write better prompts and use AI as a study helper.</p>
+                    <a class="button-link" href="tools.html">Start module</a>
+                </div>
+                <div class="card">
+                    <h3>3. Ethical AI in School</h3>
+                    <p>Use AI honestly and spot bias, mistakes and privacy risks.</p>
+                    <a class="button-link" href="ethics.html">Start module</a>
+                </div>
+            </div>
+        </section>
+
+        <section aria-labelledby="how-title">
+            <h2 id="how-title">How XP and badges work</h2>
+            <ul>
+                <li>Each lesson is worth <strong>20 XP</strong>. Read it, then press the button when it unlocks.</li>
+                <li>Each module quiz is worth <strong>30 XP</strong>. You need 3 out of 5 correct to pass.</li>
+                <li>Every <strong>50 XP</strong> is a new level.</li>
+                <li>Badges unlock as you go. See your progress on the <a href="dashboard.html">Dashboard</a>.</li>
+            </ul>
+            <p>Your progress is saved in this browser on this device.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>AI Learning Portal | A TSA Webmaster project for grades 9-12 | <a href="references.html">Sources and credits</a></p>
+    </footer>
+
+    <script src="js/progress.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
